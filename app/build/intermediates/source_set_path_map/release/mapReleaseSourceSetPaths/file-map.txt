@@ -1,0 +1,34 @@
+com.example.pz3hpl.app-startup-runtime-1.1.1-0 C:\Users\makinator\.gradle\caches\transforms-3\024485ca568a70b719dfbaa4a8987bae\transformed\startup-runtime-1.1.1\res
+com.example.pz3hpl.app-lifecycle-viewmodel-savedstate-2.6.1-1 C:\Users\makinator\.gradle\caches\transforms-3\034944683be0ecf1cb319886d8eff742\transformed\lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.pz3hpl.app-lifecycle-process-2.6.1-2 C:\Users\makinator\.gradle\caches\transforms-3\07f7562aafa40b32a5a9ebfba6b4d685\transformed\lifecycle-process-2.6.1\res
+com.example.pz3hpl.app-material-1.11.0-3 C:\Users\makinator\.gradle\caches\transforms-3\12e336bd375b5cdbaa9b9c0997932ede\transformed\material-1.11.0\res
+com.example.pz3hpl.app-core-runtime-2.2.0-4 C:\Users\makinator\.gradle\caches\transforms-3\1e629b6022bd22345afa4ff2f637b677\transformed\core-runtime-2.2.0\res
+com.example.pz3hpl.app-drawerlayout-1.1.1-5 C:\Users\makinator\.gradle\caches\transforms-3\21c934bb56fceabd78c68b79ac4ace50\transformed\drawerlayout-1.1.1\res
+com.example.pz3hpl.app-emoji2-views-helper-1.2.0-6 C:\Users\makinator\.gradle\caches\transforms-3\23af5249d8b3c6df348652e5f2dc9da1\transformed\emoji2-views-helper-1.2.0\res
+com.example.pz3hpl.app-fragment-1.3.6-7 C:\Users\makinator\.gradle\caches\transforms-3\27c320c2e37fda234a860dbc04b0c694\transformed\fragment-1.3.6\res
+com.example.pz3hpl.app-constraintlayout-2.1.4-8 C:\Users\makinator\.gradle\caches\transforms-3\2b46a1fee84dd48221991f50e844320a\transformed\constraintlayout-2.1.4\res
+com.example.pz3hpl.app-lifecycle-livedata-2.6.1-9 C:\Users\makinator\.gradle\caches\transforms-3\3df3e208b668ceb067936ce13efada75\transformed\lifecycle-livedata-2.6.1\res
+com.example.pz3hpl.app-core-ktx-1.9.0-10 C:\Users\makinator\.gradle\caches\transforms-3\3f342ae0cb499bdbc7334cc574e6957f\transformed\core-ktx-1.9.0\res
+com.example.pz3hpl.app-annotation-experimental-1.3.0-11 C:\Users\makinator\.gradle\caches\transforms-3\41bee0992c764d83bb41f83cd8988582\transformed\annotation-experimental-1.3.0\res
+com.example.pz3hpl.app-savedstate-1.2.1-12 C:\Users\makinator\.gradle\caches\transforms-3\5304fde9331661b631e43f24ec5a0609\transformed\savedstate-1.2.1\res
+com.example.pz3hpl.app-lifecycle-livedata-core-2.6.1-13 C:\Users\makinator\.gradle\caches\transforms-3\549feaa9ba28b2d1ac2e23ec9f421ca0\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.pz3hpl.app-lifecycle-viewmodel-2.6.1-14 C:\Users\makinator\.gradle\caches\transforms-3\5a68710fcfffa0cdbe67e4aa4457969a\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.pz3hpl.app-emoji2-1.2.0-15 C:\Users\makinator\.gradle\caches\transforms-3\6046f6b486c4e21dc408b467c52d36e7\transformed\emoji2-1.2.0\res
+com.example.pz3hpl.app-cardview-1.0.0-16 C:\Users\makinator\.gradle\caches\transforms-3\61f003b1cd6a7411aa4df93c598a45fb\transformed\cardview-1.0.0\res
+com.example.pz3hpl.app-recyclerview-1.1.0-17 C:\Users\makinator\.gradle\caches\transforms-3\624b821cc5c8cd6a0db50fc26241a5ca\transformed\recyclerview-1.1.0\res
+com.example.pz3hpl.app-profileinstaller-1.3.0-18 C:\Users\makinator\.gradle\caches\transforms-3\6ff8a64784c8c80854b266026e38a657\transformed\profileinstaller-1.3.0\res
+com.example.pz3hpl.app-lifecycle-runtime-2.6.1-19 C:\Users\makinator\.gradle\caches\transforms-3\7bee482ebb0e6943610a44215d55be9e\transformed\lifecycle-runtime-2.6.1\res
+com.example.pz3hpl.app-appcompat-1.6.1-20 C:\Users\makinator\.gradle\caches\transforms-3\85f640b2ca0ac204a0fd2088347c8d5e\transformed\appcompat-1.6.1\res
+com.example.pz3hpl.app-coordinatorlayout-1.1.0-21 C:\Users\makinator\.gradle\caches\transforms-3\9d6783a30957756951a0eee1d44d6e1e\transformed\coordinatorlayout-1.1.0\res
+com.example.pz3hpl.app-viewpager2-1.0.0-22 C:\Users\makinator\.gradle\caches\transforms-3\a1d2221e728202e78bd74bc9742f87c3\transformed\viewpager2-1.0.0\res
+com.example.pz3hpl.app-transition-1.2.0-23 C:\Users\makinator\.gradle\caches\transforms-3\cb7fc83c5bc2b63aab4dd0622fb52c4d\transformed\transition-1.2.0\res
+com.example.pz3hpl.app-appcompat-resources-1.6.1-24 C:\Users\makinator\.gradle\caches\transforms-3\ea8ff23b9364a5c02f909340596a9225\transformed\appcompat-resources-1.6.1\res
+com.example.pz3hpl.app-activity-1.8.0-25 C:\Users\makinator\.gradle\caches\transforms-3\fd1ba51edda3a061eaf12d3f7d11597e\transformed\activity-1.8.0\res
+com.example.pz3hpl.app-core-1.9.0-26 C:\Users\makinator\.gradle\caches\transforms-3\ff74e633926d6ef94b5b2133f9f93e43\transformed\core-1.9.0\res
+com.example.pz3hpl.app-pngs-27 C:\Users\makinator\Desktop\2026 nure\pz3-hpl\app\build\generated\res\pngs\release
+com.example.pz3hpl.app-resValues-28 C:\Users\makinator\Desktop\2026 nure\pz3-hpl\app\build\generated\res\resValues\release
+com.example.pz3hpl.app-packageReleaseResources-29 C:\Users\makinator\Desktop\2026 nure\pz3-hpl\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.pz3hpl.app-packageReleaseResources-30 C:\Users\makinator\Desktop\2026 nure\pz3-hpl\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.pz3hpl.app-release-31 C:\Users\makinator\Desktop\2026 nure\pz3-hpl\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.pz3hpl.app-main-32 C:\Users\makinator\Desktop\2026 nure\pz3-hpl\app\src\main\res
+com.example.pz3hpl.app-release-33 C:\Users\makinator\Desktop\2026 nure\pz3-hpl\app\src\release\res

@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.pz3hpl.app-release-31:/layout_activity_roman.xml.flat",
+        "source": "com.example.pz3hpl.app-main-32:/layout/activity_roman.xml"
+    },
+    {
+        "merged": "com.example.pz3hpl.app-release-31:/layout_activity_rps.xml.flat",
+        "source": "com.example.pz3hpl.app-main-32:/layout/activity_rps.xml"
+    },
+    {
+        "merged": "com.example.pz3hpl.app-release-31:/layout_activity_calculator.xml.flat",
+        "source": "com.example.pz3hpl.app-main-32:/layout/activity_calculator.xml"
+    },
+    {
+        "merged": "com.example.pz3hpl.app-release-31:/layout_activity_day_of_week.xml.flat",
+        "source": "com.example.pz3hpl.app-main-32:/layout/activity_day_of_week.xml"
+    },
+    {
+        "merged": "com.example.pz3hpl.app-release-31:/layout_activity_main.xml.flat",
+        "source": "com.example.pz3hpl.app-main-32:/layout/activity_main.xml"
+    }
+]
